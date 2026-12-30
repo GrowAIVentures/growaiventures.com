@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grow AI Ventures</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://growaiventures.com/">
+<meta name="description" content="Grow AI Ventures turns new AI ideas into real products. First product: RankKoala.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath d='M28.9 8.8A16 16 0 1 0 40 24H26' fill='none' stroke='%231230d8' stroke-width='9'/%3E%3Ccircle cx='38.6' cy='10.4' r='4.8' fill='%23ff6b47'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:Host;src:url(host.woff2) format("woff2");font-weight:300 800;font-display:swap}
+:root{--blue:#1230d8;--ink:#0e1220;--soft:#525a6b;--line:#d8dbe3;--dot:#ff6b47;--rk:#6d5dfc;--rkd:#4f3fd6;color-scheme:light}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:400 18px/1.55 Host,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+html[lang=en] body [lang=de],html[lang=de] body [lang=en]{display:none}
+.w{width:min(1280px,100% - 2*clamp(18px,4vw,56px));margin-inline:auto}
+h1,h2,h3{margin:0;font-weight:600;letter-spacing:-.03em;line-height:1.06;text-wrap:balance}h2{font-size:clamp(34px,4.4vw,60px)}h3{font-size:23px;line-height:1.2;letter-spacing:-.015em}
+p{margin:0;max-width:60ch}a{color:inherit;text-underline-offset:5px}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px;border-radius:3px}
+.hero{background:var(--blue);color:#fff}
+header{display:flex;align-items:center;gap:10px 34px;padding:22px 0}header a{text-decoration:none;font-size:17px;min-height:44px;display:inline-flex;align-items:center}header a:hover{text-decoration:underline}
+.brand{gap:12px;margin-right:auto;font-size:21px!important;font-weight:650;letter-spacing:-.025em;white-space:nowrap;text-decoration:none!important}.brand svg{width:38px;height:38px}
+.m{fill:none;stroke:currentColor;stroke-width:9}.m+circle{fill:var(--dot)}
+.lg{display:flex}.lg button{font:inherit;font-size:16px;min-width:42px;min-height:44px;border:0;background:none;color:#fff;cursor:pointer}.lg [aria-pressed=true]{font-weight:700;text-decoration:underline;text-underline-offset:7px;text-decoration-thickness:2px}
+.h{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:32px 48px;align-items:center;padding-block:clamp(28px,4vw,56px) clamp(48px,6vw,84px)}
+h1{font-size:clamp(42px,5.9vw,88px);line-height:.99;letter-spacing:-.045em}.h p{font-size:clamp(18px,1.6vw,22px);line-height:1.5;margin:30px 0 36px;max-width:40ch}
+.btn{display:inline-flex;align-items:center;min-height:54px;padding:0 26px;border-radius:27px;background:#fff;color:var(--blue);font-weight:650;text-decoration:none}.btn:hover{background:#dfe4ff}
+.stage canvas{display:block;width:100%;aspect-ratio:1/.92}.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:10px}
+.steps button{font:inherit;font-size:17px;text-align:left;min-height:48px;padding:10px 0 0;color:#fff;background:none;border:0;border-top:2px solid #ffffff66;cursor:pointer}.steps [aria-pressed=true]{font-weight:700;border-top:4px solid var(--dot);padding-top:8px}
+.say{padding-block:clamp(72px,10vw,150px)}.say p{max-width:23em;font-size:clamp(28px,3.9vw,54px);line-height:1.14;letter-spacing:-.03em;font-weight:500;text-wrap:pretty}
+.rk{background:#efedfe;padding-block:clamp(56px,7vw,104px)}.rk>.w>h2{margin-bottom:clamp(36px,4vw,60px)}
+.rkt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:40px clamp(32px,5vw,76px);align-items:center}
+.logo{display:flex;align-items:center;gap:12px;font-size:29px!important;font-weight:700;letter-spacing:-.03em;margin-bottom:22px}.logo svg{width:48px;height:48px}.logo b{font-weight:inherit;color:var(--rkd);margin-left:-12px}
+.rk h4.q{margin:0;font-size:clamp(26px,2.5vw,36px);line-height:1.12;letter-spacing:-.025em;font-weight:600;text-wrap:balance}.rk .t p{margin:18px 0 28px;color:#3b4054}.rk .btn{background:var(--rkd);color:#fff}.rk .btn:hover{background:#3f31b5}
+figure{margin:0;background:#fff;border-radius:16px;padding:clamp(18px,2.2vw,30px);font-size:15.5px;line-height:1.4;box-shadow:0 30px 60px -30px #4f3fd655}
+.ft{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 12px;font-weight:650;font-size:18px;padding-bottom:16px}.ft>span:last-child{color:var(--rkd);font-weight:500;font-size:15px}
+.k{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-block:1px solid #e4e5ec}.k div{padding:14px 10px 14px 0}.k strong{display:block;font-size:38px;line-height:1.1;letter-spacing:-.03em;font-weight:650}.k strong span{font:inherit;color:inherit}.k small,.k div>span{font-size:14.5px;color:var(--soft)}
+.bars{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 32px;padding-top:18px}.bars h4{margin:0 0 10px;font-size:16px;font-weight:650}
+.r{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px 8px;margin-top:9px}.r i{grid-column:1/-1;height:7px;background:#e9eaf0}.r i::before{content:"";display:block;height:100%;width:calc(var(--v)*1%);background:#8d94a6}.r.y i::before{background:var(--rk)}
+figcaption{margin-top:18px;font-size:14.5px;color:var(--soft)}
+.how{padding-block:clamp(72px,9vw,136px)}.how ol{list-style:none;margin:clamp(40px,5vw,72px) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px clamp(20px,3vw,44px)}
+.how i{display:flex;align-items:flex-end;height:92px;margin-bottom:22px;border-bottom:2px solid var(--ink)}.how i::before{content:"";width:var(--s);aspect-ratio:1;border-radius:50%;background:var(--blue);margin-bottom:12px}.how li:last-child i::before{background:var(--dot)}.how li p{margin-top:10px;color:var(--soft)}
+.co{background:var(--ink);color:#fff;padding-block:clamp(64px,8vw,120px)}.co .w{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:32px 72px;align-items:end}.co p{color:#ccd1de;font-size:20px}.co p+p{margin-top:18px}
+.ct{background:var(--blue);color:#fff;padding-block:clamp(64px,8vw,120px)}.ct p{margin-top:22px;font-size:20px}.ct .mail{display:inline-block;margin-top:34px;font-size:clamp(24px,3.6vw,48px);font-weight:600;letter-spacing:-.03em;line-height:1.2;text-decoration-thickness:2px}.ct small{display:block;margin-top:14px;font-size:16px}
+footer{padding-block:44px 48px}footer .brand{display:inline-flex;align-items:center;margin-bottom:28px}details{border-top:1px solid var(--line)}summary{min-height:56px;display:flex;align-items:center;justify-content:space-between;cursor:pointer;font-weight:600;list-style:none}summary::-webkit-details-marker{display:none}summary::after{content:"+";font-size:24px;font-weight:400}[open]>summary::after{content:"\2212"}
+details>div{padding-bottom:22px;color:var(--soft)}details p+p{margin-top:6px}.end{padding-top:22px;border-top:1px solid var(--line);font-size:16px;color:var(--soft);max-width:none}
+@media(max-width:1000px){.how ol{grid-template-columns:repeat(2,minmax(0,1fr))}.rkt,.co .w{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:820px){.h{grid-template-columns:minmax(0,1fr)}.stage{max-width:520px}}
+@media(max-width:700px){header .n{display:none}.k,.bars{grid-template-columns:repeat(2,minmax(0,1fr))}.bars{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.how ol{grid-template-columns:minmax(0,1fr)}.how i{height:auto;padding-top:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body id="top">
+<div class="hero"><div class="w"><header><a class="brand" href="#top"><svg viewBox="0 0 48 48" aria-hidden="true"><path class="m" d="M28.9 8.8A16 16 0 1 0 40 24H26"/><circle cx="38.6" cy="10.4" r="4.8"/></svg>Grow AI Ventures</a>
+<a class="n" href="#projects"><span lang="en">Projects</span><span lang="de">Projekte</span></a><a class="n" href="#approach"><span lang="en">Approach</span><span lang="de">Arbeitsweise</span></a><a class="n" href="#contact"><span lang="en">Contact</span><span lang="de">Kontakt</span></a>
+<div class="lg"><button id="en" aria-pressed="true" aria-label="English">EN</button><button id="de" aria-pressed="false" aria-label="Deutsch">DE</button></div></header>
+<div class="h"><div><h1><span lang="en">New AI ideas become real products here.</span><span lang="de">Hier werden neue KI-Ideen zu echten Produkten.</span></h1>
+<p><span lang="en">Grow AI Ventures invents, builds and runs its own AI software. From the first sketch to daily use, all from one source.</span><span lang="de">Grow AI Ventures erfindet, baut und betreibt eigene <span style="white-space:nowrap">KI-Software</span>. Von der ersten Skizze bis zum täglichen Einsatz, alles aus einer Hand.</span></p>
+<a class="btn" href="#projects"><span lang="en">See our first product</span><span lang="de">Unser erstes Produkt ansehen</span></a></div>
+<div class="stage"><canvas id="cv" role="img" aria-label="Points turn from a loose idea into a prototype and then into the Grow AI Ventures logo"></canvas><div class="steps"><button id="s1" aria-pressed="true"><span lang="en">Idea</span><span lang="de">Idee</span></button><button id="s2" aria-pressed="false"><span lang="en">Prototype</span><span lang="de">Prototyp</span></button><button id="s3" aria-pressed="false"><span lang="en">Product</span><span lang="de">Produkt</span></button></div></div></div></div></div>
+<main><section class="say w"><p><span lang="en">AI is changing how people search, decide and work. That creates new questions for businesses. We build the software that answers them.</span><span lang="de">KI verändert, wie Menschen suchen, entscheiden und arbeiten. Für Unternehmen entstehen dadurch neue Fragen. Wir bauen die Software, die sie beantwortet.</span></p></section>
+<section id="projects" class="rk"><div class="w"><h2><span lang="en">Our first product</span><span lang="de">Unser erstes Produkt</span></h2><div class="rkt"><div class="t">
+<h3 class="logo"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#6d5dfc"/><g fill="#fff"><circle cx="7.9" cy="11.2" r="5"/><circle cx="24.1" cy="11.2" r="5"/><path d="M16 7.6c5.7 0 9.4 4 9.4 9.2 0 5.3-3.9 8.9-9.4 8.9s-9.4-3.6-9.4-8.9c0-5.2 3.7-9.2 9.4-9.2Z"/></g><g fill="#6d5dfc"><circle cx="7.5" cy="11" r="2.3"/><circle cx="24.5" cy="11" r="2.3"/><circle cx="11.3" cy="15.7" r="1.35"/><circle cx="20.7" cy="15.7" r="1.35"/><rect x="13.9" y="14.2" width="4.2" height="6" rx="2.1"/></g><path d="M13.2 21.9c.8.95 1.75 1.35 2.8 1.35s2-.4 2.8-1.35" fill="none" stroke="#6d5dfc" stroke-width="1.2" stroke-linecap="round"/></svg>Rank<b>Koala</b></h3>
+<h4 class="q"><span lang="en">When customers ask AI, does it name your business?</span><span lang="de">Wenn Kunden die KI fragen: Nennt sie Ihr Unternehmen?</span></h4>
+<p><span lang="en">RankKoala measures how often ChatGPT, Claude, Perplexity and Gemini mention a business. It shows which competitors come first and what to improve next.</span><span lang="de">RankKoala misst, wie oft ChatGPT, Claude, Perplexity und Gemini ein Unternehmen nennen. Es zeigt, welche Wettbewerber vorn liegen und was sich als Nächstes verbessern lässt.</span></p>
+<a class="btn" lang="en" href="https://rankkoala.com/en">Visit rankkoala.com</a><a class="btn" lang="de" href="https://rankkoala.com/">rankkoala.com besuchen</a></div>
+<figure><div class="ft"><span>Klarsicht Autoglas</span><span><span lang="en">Sample data, 30 days</span><span lang="de">Beispieldaten, 30 Tage</span></span></div>
+<div class="k"><div><span lang="en">AI visibility</span><span lang="de">KI-Sichtbarkeit</span><strong>28</strong><small><span lang="en">out of 100</span><span lang="de">von 100</span></small></div><div><span lang="en">Mentions</span><span lang="de">Erwähnungen</span><strong>169</strong><small><span lang="en">in 524 answers</span><span lang="de">von 524 Antworten</span></small></div><div><span lang="en">Avg. position</span><span lang="de">Ø Position</span><strong><span lang="en">2.0</span><span lang="de">2,0</span></strong><small><span lang="en">when mentioned</span><span lang="de">bei Nennung</span></small></div><div><span lang="en">Potential</span><span lang="de">Potenzial</span><strong>3</strong><small><span lang="en">of 12 questions</span><span lang="de">von 12 Fragen</span></small></div></div>
+<div class="bars"><div><h4><span lang="en">AI platforms</span><span lang="de">KI-Plattformen</span></h4><div class="r y" style="--v:32"><span>ChatGPT</span><b>32</b><i></i></div><div class="r y" style="--v:25"><span>Claude</span><b>25</b><i></i></div><div class="r y" style="--v:35"><span>Perplexity</span><b>35</b><i></i></div><div class="r y" style="--v:18"><span>Gemini</span><b>18</b><i></i></div></div>
+<div><h4><span lang="en">Competitor comparison</span><span lang="de">Wettbewerbsvergleich</span></h4><div class="r" style="--v:71"><span>Spreeglas Mobil</span><b>71</b><i></i></div><div class="r" style="--v:57"><span>Scheibenwerk Mitte</span><b>57</b><i></i></div><div class="r" style="--v:38"><span>Autoglas Havelland</span><b>38</b><i></i></div><div class="r y" style="--v:28"><span>Klarsicht Autoglas</span><b>28</b><i></i></div></div></div>
+<figcaption><span lang="en">Excerpt from the RankKoala dashboard. All businesses and figures shown are made up.</span><span lang="de">Ausschnitt aus dem RankKoala-Dashboard. Alle gezeigten Betriebe und Zahlen sind erfunden.</span></figcaption></figure></div></div></section>
+<!-- NEXT PROJECT: copy the .rkt block above, change logo and colours, place it here -->
+<section id="approach" class="how w"><h2><span lang="en">How an idea grows</span><span lang="de">Wie eine Idee wächst</span></h2>
+<ol><li><i style="--s:14px"></i><h3><span lang="en">Find the problem</span><span lang="de">Problem finden</span></h3><p><span lang="en">Every project starts with a question that businesses cannot answer well today.</span><span lang="de">Jedes Projekt beginnt mit einer Frage, die Unternehmen heute nicht gut beantworten können.</span></p></li>
+<li><i style="--s:28px"></i><h3><span lang="en">Build it early</span><span lang="de">Früh bauen</span></h3><p><span lang="en">We would rather show a working prototype than a long presentation.</span><span lang="de">Wir zeigen lieber einen Prototyp, der funktioniert, als eine lange Präsentation.</span></p></li>
+<li><i style="--s:48px"></i><h3><span lang="en">Test honestly</span><span lang="de">Ehrlich prüfen</span></h3><p><span lang="en">We measure what works, say what is uncertain and drop what helps nobody.</span><span lang="de">Wir messen, was wirkt, benennen, was unsicher ist, und streichen, was niemandem hilft.</span></p></li>
+<li><i style="--s:76px"></i><h3><span lang="en">Let it grow</span><span lang="de">Wachsen lassen</span></h3><p><span lang="en">What proves itself gets its own name, its own website and room to grow.</span><span lang="de">Was sich bewährt, bekommt einen eigenen Namen, eine eigene Website und Raum zum Wachsen.</span></p></li></ol></section>
+<section class="co"><div class="w"><h2><span lang="en">We don’t just talk about AI. We work with it.</span><span lang="de">Wir reden nicht nur über KI. Wir arbeiten mit ihr.</span></h2><div><p><span lang="en">AI agents take on the recurring tasks in our own company. That leaves more time for ideas, and the decisions stay with people.</span><span lang="de">In unserem eigenen Unternehmen übernehmen KI-Agenten die wiederkehrenden Aufgaben. So bleibt mehr Zeit für Ideen, und die Entscheidungen treffen Menschen.</span></p><p><span lang="en">Grow AI Ventures is run by its founder. Further projects will follow RankKoala.</span><span lang="de">Grow AI Ventures ist inhabergeführt. Auf RankKoala folgen weitere Projekte.</span></p></div></div></section>
+<section id="contact" class="ct"><div class="w"><h2><span lang="en">Let’s talk about what comes next.</span><span lang="de">Sprechen wir über das, was als Nächstes kommt.</span></h2><p><span lang="en">Write to us in German or English.</span><span lang="de">Schreiben Sie uns auf Deutsch oder Englisch.</span></p>
+<a class="mail" href="mailto:hello@rankkoala.com">hello@rankkoala.com</a><small><span lang="en">For RankKoala. The company’s own address will follow.</span><span lang="de">Für RankKoala. Die eigene Adresse des Unternehmens folgt.</span></small></div></section></main>
+<footer class="w"><a class="brand" href="#top" style="color:#1230d8"><svg viewBox="0 0 48 48" aria-hidden="true"><path class="m" d="M28.9 8.8A16 16 0 1 0 40 24H26"/><circle cx="38.6" cy="10.4" r="4.8"/></svg>Grow AI Ventures</a>
+<details><summary><span lang="en">Legal notice</span><span lang="de">Impressum</span></summary><div><p>Grow AI Ventures</p><p><span lang="en">Email: hello@rankkoala.com</span><span lang="de">E-Mail: hello@rankkoala.com</span></p><p><span lang="en">The owner’s name and address are being added.</span><span lang="de">Name und Anschrift des Inhabers werden ergänzt.</span></p></div></details>
+<details><summary><span lang="en">Privacy policy</span><span lang="de">Datenschutzerklärung</span></summary><div><p><span lang="en">This page sets no cookies, uses no tracking and loads no fonts from other servers. Your language choice is stored only in your browser. The site is hosted on GitHub Pages (GitHub Inc., USA). GitHub stores visitors’ IP addresses for security purposes. The full policy is being added.</span><span lang="de">Diese Seite setzt keine Cookies, nutzt kein Tracking und lädt keine Schriften von fremden Servern. Ihre Sprachwahl wird nur in Ihrem Browser gespeichert. Die Website liegt bei GitHub Pages (GitHub Inc., USA). GitHub speichert die IP-Adressen der Besucher zu Sicherheitszwecken. Die vollständige Erklärung wird ergänzt.</span></p></div></details>
+<p class="end">© 2026 Grow AI Ventures</p></footer>
+<script>
+{
+const $=i=>document.getElementById(i),K='gav-lang',b=['en','de'].map($);
+const set=l=>{document.documentElement.lang=l;b.forEach(x=>x.setAttribute('aria-pressed',x.id===l))};
+let l=(navigator.language||'').startsWith('de')?'de':'en';try{l=localStorage.getItem(K)||l}catch(e){}
+set(l==='de'?'de':'en');b.forEach(x=>x.onclick=()=>{set(x.id);try{localStorage.setItem(K,x.id)}catch(e){}});
+}
+{
+// Points move from a loose idea to a prototype to a finished whole (the Grow AI Ventures mark)
+const cv=document.getElementById('cv'),c=cv.getContext('2d'),N=1100,S=240,still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const sample=draw=>{const o=document.createElement('canvas');o.width=o.height=S;const g=o.getContext('2d',{willReadFrequently:true});g.fillStyle=g.strokeStyle='#000';draw(g);const d=g.getImageData(0,0,S,S).data;let p=[];for(let s=3;s<14;s+=.25){p=[];for(let y=s/2;y<S;y+=s)for(let x=s/2;x<S;x+=s){const j=((y|0)*S+(x|0))*4;if(d[j+3]>128)p.push([x/S,y/S,d[j]>128])};if(p.length<=N)break}
+return Array.from({length:N},(_,i)=>p[i%p.length]).sort((a,b)=>a[0]-b[0]||a[1]-b[1])};
+const idea=Array.from({length:N},(_,i)=>{const r=Math.sqrt((i+.5)/N)*.5,a=i*2.39996,w=1+.16*Math.sin(a*3)+.1*Math.sin(i);return[.5+r*w*Math.cos(a)*.78,.5+r*w*Math.sin(a)*.78,i%23===0]}).sort((a,b)=>a[0]-b[0]);
+const proto=sample(g=>{g.lineWidth=7;g.strokeRect(14,34,212,172);g.fillRect(14,34,212,24);g.fillRect(32,76,76,14);g.fillRect(32,100,56,8);g.fillRect(32,118,66,8);g.fillRect(32,160,46,22);g.strokeRect(130,80,76,100);g.fillStyle='#f00';g.fillRect(144,140,11,34);g.fillRect(163,118,11,56);g.fillRect(182,98,11,76)});
+const mark=sample(g=>{g.scale(S/43,S/43);g.translate(-2.5,-2.5);g.lineWidth=9;g.stroke(new Path2D('M28.9 8.8A16 16 0 1 0 40 24H26'));g.fillStyle='#f00';g.beginPath();g.arc(38.6,10.4,4.8,0,7);g.fill()});
+const shapes=[idea,proto,mark],btn=[...document.querySelectorAll('.steps button')],delay=idea.map(()=>Math.random()*.45);
+let k=0,from=idea,to=idea,t0=0,raf=0,timer=0,W=0,H=0,mx=-9,my=-9;
+const ease=x=>x<.5?4*x**3:1-(2-2*x)**3/2,pos=(i,q)=>{const e=ease(Math.min(1,Math.max(0,(q-delay[i])/.55)));return[from[i][0]+(to[i][0]-from[i][0])*e,from[i][1]+(to[i][1]-from[i][1])*e,(q>.5?to:from)[i][2]]};
+const prog=()=>still?1:Math.min(1,(performance.now()-t0)/1700);
+function paint(){raf=0;const q=prog(),z=Math.min(W,H),ox=(W-z)/2,oy=(H-z)/2,r=z*.0085;c.clearRect(0,0,W,H);
+for(let i=0;i<N;i++){let[x,y]=pos(i,q);x=ox+x*z;y=oy+y*z;const dx=x-mx,dy=y-my,d=Math.hypot(dx,dy)||1,R=z*.13;if(d<R){x+=dx/d*(R-d)*.45;y+=dy/d*(R-d)*.45}c.fillStyle=(q>.5?to:from)[i][2]?'#ff6b47':'#fff';c.beginPath();c.arc(x,y,r,0,7);c.fill()}
+if(q<1)ask()}
+const ask=()=>{if(!raf)raf=requestAnimationFrame(paint)};
+const go=n=>{const q=prog();from=Array.from({length:N},(_,i)=>pos(i,q));to=shapes[n];k=n;t0=performance.now();btn.forEach((x,i)=>x.setAttribute('aria-pressed',i===n));ask()};
+btn.forEach((x,i)=>x.onclick=()=>{clearTimeout(timer);go(i)});
+const size=()=>{const d=Math.min(2,devicePixelRatio||1);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*d;cv.height=H*d;c.setTransform(d,0,0,d,0,0);ask()};
+const ro=new ResizeObserver(size);ro.observe(cv);
+if(!still){cv.onpointermove=e=>{const b=cv.getBoundingClientRect();mx=e.clientX-b.left;my=e.clientY-b.top;ask()};cv.onpointerleave=()=>{mx=my=-9999;ask()}}
+if(still)go(2);else{const next=()=>{if(k<2){go(k+1);timer=setTimeout(next,3400)}};timer=setTimeout(next,1300)}
+}
+</script></body></html>
